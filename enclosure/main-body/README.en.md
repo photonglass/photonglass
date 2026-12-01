@@ -41,10 +41,11 @@ These settings are for the Bambu Lab A1 with Bambu Studio. For other printers, a
 | Item | Setting |
 |---|---|
 | Printer | Bambu Lab A1 (0.4 mm nozzle) |
-| Filament | **Bambu PETG HF** (or PETG Basic; for other makers' filament, Generic PETG) |
+| Filament | **Bambu PETG Basic** (for other makers' PETG, Generic PETG) |
 | Process | **0.20mm Standard @BBL A1** |
 | Build plate | **Textured PEI**. On a smooth PEI plate, apply a thin layer of glue stick (this stops the PETG sticking so strongly that it tears the PEI) |
 
+Print the black parts in Bambu Lab PETG Basic (black), bought from the official Bambu Lab store. The settings for the black parts were checked with this material.
 The temperatures (nozzle around 250 °C, bed 70 °C) and the fan can be left as they are in the filament preset.
 
 ### Changes from the presets
@@ -70,6 +71,7 @@ The sub button has a small base, 1.7 mm high, on the bed side, and above it the 
 ### Status lamp lens (clear PETG)
 FDM cannot make it transparent like glass, so that you can see through it. Even so, by **leaving no voids inside** and **printing slowly and fairly hot**, you get a lens that lets the light of the LED through well.
 
+- **Material**: use Bambu Lab PETG Translucent in Clear (bought from the official Bambu Lab store).
 - **Print it on a separate plate from the black parts.** If you switch from black to clear with the AMS lite, a little leftover black mixes in and turns it grey.
 - Opening `3mf/status_lens_plate_A1.3mf` gives eight lenses spaced 15 mm apart. With only one, the layers are too small and the round dome melts out of shape.
 - Choose **Bambu PETG Translucent** as the filament preset (Generic PETG for other makers' filament). Before printing, dry the filament at 65 °C for 6–8 hours (because it looks whitish if it has absorbed moisture).
@@ -107,10 +109,10 @@ FDM cannot make it transparent like glass, so that you can see through it. Even 
 - Screw holes or button holes are too small → set "X-Y hole compensation" to +0.05 to +0.1 mm for that part only.
 
 ## Required parts
-| Part | Qty |
-|---|---|
-| Printed parts (body front, back and side, main button, sub button, status lamp lens) | 1 each |
-| Screws: WILCO (ウィルコ) FBP-0208EB, to fix the body back to the body front | 4 |
+| Part | Where to buy | Qty |
+|---|---|---|
+| Printed parts (body front, back and side, main button, sub button, status lamp lens) | Print them on a 3D printer (for the material, see "[Print settings](#print-settings)") | 1 each |
+| Screws: WILCO (ウィルコ) FBP-0208EB (black), to fix the body back to the body front | WILCO | 4 |
 
 ## Assembly
 Left/right and front/back here are as seen with the body front laid outer face down and its stepped corner at the back right. In this orientation, the left wall has the hole for the sub button and the window for the status lamp, the right wall has the holes for the HDMI connector and the headphones, and the body side fits at the front.

@@ -54,7 +54,7 @@ Every part has a JLCPCB part number (LCSC number), so the parts are matched auto
 | What to check | Details |
 |---|---|
 | Out-of-stock parts (shown in red) | Search for another part with the same value and the same footprint and substitute it. For resistors and capacitors, anything with the same value and size (0603) will do |
-| U$1 on the main board (40-pin socket) | A through-hole part. **Having it assembled adds a THT (manual assembly) charge.** To keep the cost down, untick its row and solder it yourself when the boards arrive |
+| U$1 on the main board (40-pin socket) | A through-hole part, so a THT (manual assembly) charge is added. **Leave its row ticked and have JLCPCB assemble it** |
 | "Extended" parts | Each type incurs an extra charge (a setup fee for the part). None of these parts has an alternative, so leave them as they are |
 
 ### Parts not to be assembled (hand-soldered)
@@ -63,11 +63,11 @@ The following parts of the main board affect the feel of the controls and the ou
 | Part | Part number | Where to buy |
 |---|---|---|
 | VR1 volume control | R1001G16T2B-B10K | aitendo |
-| SW_SUB / SW_UP / SW_DOWN | SKHHLPA010 | Akizuki Denshi (107193) |
+| SW_SUB / SW_UP / SW_DOWN | ALPS SKHHLPA010 | Akizuki Denshi (107193) |
 | SW_MAIN | P-03646 (Cosland TS-0606-F-N-RED) | Akizuki Denshi |
-| SPK / 5V connectors (vertical) | JST B2B-XH-A(LF)(SN) | LCSC (C158012) |
+| SPK / 5V connectors (vertical) | JST B2B-XH-A(LF)(SN) | Akizuki Denshi (112247) |
 
-The part numbers and where to buy them follow the order list (2026-10-20 version). LCSC parts can also be bought "parts only" within the same order (JLCPCB's Parts → Order Parts, or LCSC.com).
+The part numbers and where to buy them follow the order list (2026-10-20 version). LCSC also stocks the same JST B2B-XH-A(LF)(SN) (C158012), and it can be bought "parts only" together with the JLCPCB order (JLCPCB's Parts → Order Parts, or LCSC.com).
 
 ## 4. Checking part orientation (preview screen)
 Clicking "NEXT" shows a preview with the parts placed on the board. **This is the most important step.** If the orientation or position of a part is wrong, click the part and rotate or move it to correct it.
@@ -82,7 +82,7 @@ For ICs, check that the pin 1 mark (a dot or notch) lines up with the pin 1 mark
 | Main | CN1 headphone jack | Whether the socket faces outward from the board (the right edge) |
 | Main | CN3 HDMI | Whether the opening faces outward from the board |
 | Main | CN2 camera connector | Whether the outline of the part lines up with the silkscreen frame |
-| Main | U$1 40-pin socket | Only if you had it assembled. Whether it is on the top side (Top) |
+| Main | U$1 40-pin socket | Whether it is on the top side (Top) |
 | Camera | CN1 HDMI | Whether the opening faces the edge of the board |
 | Camera | CN2 camera connector | Whether the opening faces the edge on the camera side |
 | Camera | SW1 tactile switch | Whether the part you press faces the edge of the board (the shutter side) |

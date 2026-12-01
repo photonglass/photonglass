@@ -8,7 +8,7 @@
 - データシート
 - 回路図記号のピン（ピン名 → パッド）が、データシートのピン配置と一致しているか
 
-部品番号はすべて JLCPCB の部品ライブラリで在庫を確認済みです（2026-10-15 時点）。ただし、手はんだの VR1・SW_MAIN・SW_SUB / UP / DOWN は、発注リスト（2026-10-20 版）に合わせて、秋月電子・aitendo で買う部品に変更しています（JLCPCB での在庫の確認の対象外）。
+部品番号はすべて JLCPCB の部品ライブラリで在庫を確認済みです（2026-10-15 時点）。ただし、手はんだの VR1・SW_MAIN・SW_SUB / UP / DOWN は、発注リスト（2026-10-20 版）に合わせて、秋月電子・aitendo で買う部品に変更しています（JLCPCB での在庫の確認の対象外）。手はんだの SPK・5V のコネクタ（JST `B2B-XH-A(LF)(SN)`）は、部品はそのままで、購入先を発注リストに合わせて秋月電子にしています。
 
 - JLCPCB 実装 **13** 行（メイン） / **6** 行（カメラ）
 - 手はんだ **7** 個（メイン基板）
@@ -30,7 +30,7 @@
 | VR1<br>音量ボリューム（2連） | ALPS RK10J（型番指定なし）<br>代替 | `R1001G16T2B-B10K`<br>aitendo（発注リストの部品） | 手はんだ | 一致・注意あり<br>RK10J12E002L と、2連・10kΩ・B系テーパー・回転角 270° で電気的に同等。ダイヤル径と厚みだけが異なる。注意点 2 | [aitendo](https://www.aitendo.com/product/20676) |
 | SW_SUB, SW_UP, SW_DOWN<br>サイドプッシュスイッチ | ALPS SKHH サイドプッシュ（型番指定なし）<br>同シリーズ | `SKHHLPA010`<br>秋月電子 · `107193`（発注リストの部品） | 手はんだ | 一致・注意あり<br>SKHHLQA010 とは、ステム長と操作力が異なる別バリエーション。実際に実装したのはこの部品。注意点 4 | [秋月電子](https://akizukidenshi.com/catalog/g/g107193/) |
 | SW_MAIN<br>メインスイッチ（裏面） | 秋月 P-03647 = Cosland DTS-63-N-V（6.2mm角・高さ7mm）<br>同シリーズ | `P-03646`<br>Cosland TS-0606-F-N-RED · 秋月電子（発注リストの部品） | 手はんだ | 一致<br>秋月が DTS-63 系として扱う部品。DTS-63K-V とフットプリント・全高とも互換 | [秋月電子](https://akizukidenshi.com/catalog/g/g103646/) [元: 秋月](https://akizukidenshi.com/goodsaffix/ts-0606_20200714.pdf) |
-| SPK, 5V<br>2ピンコネクタ（縦型） | JST S2B-XH-A（横型）<br>代替 | `B2B-XH-A(LF)(SN)`<br>JST · `C158012` · 在庫 241,489 | 手はんだ | 一致<br>縦型（上から挿す）に変更。パッドは同じ。ピン1 = 四角パッド（5V / SPK+）。本体が基板内に収まるよう 0.5mm 下げて配置 | [データシート](https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_JST-B2B-XH-A-LF-SN_C158012.pdf) [LCSC](https://lcsc.com/product-detail/wire-to-board-connector_jst-b2b-xh-a-lf-sn_C158012.html) |
+| SPK, 5V<br>2ピンコネクタ（縦型） | JST S2B-XH-A（横型）<br>代替 | `B2B-XH-A(LF)(SN)`<br>JST · `C158012` · 在庫 241,489<br>秋月電子 · `112247`（発注リストの部品） | 手はんだ | 一致<br>縦型（上から挿す）に変更。パッドは同じ。ピン1 = 四角パッド（5V / SPK+）。本体が基板内に収まるよう 0.5mm 下げて配置 | [データシート](https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_JST-B2B-XH-A-LF-SN_C158012.pdf) [LCSC](https://lcsc.com/product-detail/wire-to-board-connector_jst-b2b-xh-a-lf-sn_C158012.html) [秋月電子](https://akizukidenshi.com/catalog/g/g112247/) |
 | C2〜C4, C7〜C11<br>パスコン 0.1µF | 0603 0.1µF<br>同一 | `CC0603KRX7R9BB104`<br>YAGEO · `C14663` · 在庫 51,101,481 | JLCPCB 実装 | 一致<br>値・サイズ同じ（50V X7R） | [データシート](https://www.lcsc.com/datasheet/lcsc_datasheet_2211101700_YAGEO-CC0603KRX7R9BB104_C14663.pdf) [LCSC](https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_yageo-cc0603krx7r9bb104_C14663.html) |
 | C1<br>2.2µF | 0603 2.2µF<br>同一 | `CL10A225KO8NNNC`<br>Samsung Electro-Mechanics · `C23630` · 在庫 3,546,419 | JLCPCB 実装 | 一致<br>値・サイズ同じ（16V X5R） | [データシート](https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A225KO8NNNC_C23630.pdf) [LCSC](https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_samsung-electro-mechanics-cl10a225ko8nnnc_C23630.html) |
 | C5, C6<br>DAC 出力フィルタ 2200pF | 0603 2200pF<br>同一 | `0603B222K500NT`<br>FH (Guangdong Fenghua Advanced Tech) · `C1604` · 在庫 991,140 | JLCPCB 実装 | 一致<br>値・サイズ同じ（X7R）。音質優先なら C0G の C33353 も可 | [データシート](https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603B222K500NT_C1604.pdf) [LCSC](https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_fh-guangdong-fenghua-advanced-tech-0603b222k500nt_C1604.html) |
@@ -58,7 +58,7 @@
 - `R1001G16T2B-B10K` × 1<br>VR1 — 音量ボリューム（2連） · [aitendo](https://www.aitendo.com/product/20676)
 - `SKHHLPA010` × 3<br>SW_SUB, SW_UP, SW_DOWN — サイドプッシュスイッチ · [秋月電子 107193](https://akizukidenshi.com/catalog/g/g107193/)
 - `P-03646` × 1<br>SW_MAIN — メインスイッチ（裏面）、Cosland TS-0606-F-N-RED · [秋月電子 103646](https://akizukidenshi.com/catalog/g/g103646/)
-- `B2B-XH-A(LF)(SN)` × 2<br>SPK, 5V — 2ピンコネクタ（縦型） · [C158012](https://lcsc.com/product-detail/wire-to-board-connector_jst-b2b-xh-a-lf-sn_C158012.html)
+- `B2B-XH-A(LF)(SN)` × 2<br>SPK, 5V — 2ピンコネクタ（縦型）、JST · [秋月電子 112247](https://akizukidenshi.com/catalog/g/g112247/)（LCSC の [C158012](https://lcsc.com/product-detail/wire-to-board-connector_jst-b2b-xh-a-lf-sn_C158012.html) も同じ部品）
 
 ## 注意点
 
