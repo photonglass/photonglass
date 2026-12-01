@@ -41,11 +41,11 @@ Bambu Lab A1・Bambu Studio での設定です。ほかのプリンターでも�
 | 項目 | 設定 |
 |---|---|
 | プリンター | Bambu Lab A1（0.4 mm ノズル） |
-| フィラメント | **Bambu PETG Basic**（発注リストの材料。PETG HF を使う場合は Bambu PETG HF、他社品なら Generic PETG） |
+| フィラメント | **Bambu PETG Basic**（他社品の PETG なら Generic PETG） |
 | プロセス | **0.20mm Standard @BBL A1** |
 | ビルドプレート | **テクスチャ PEI**。スムース PEI の場合はスティックのりを薄く塗る（PETG がくっつきすぎて PEI がはがれるのを防ぐ） |
 
-発注リストでは、黒の部品の材料に Bambu Lab の PETG Basic（黒）を使い、Bambu Lab 公式ストアで買っています。
+黒の部品は Bambu Lab の PETG Basic（黒）で刷ります（購入先：Bambu Lab 公式ストア）。黒の部品の設定は、この材料で確かめたものです。
 温度（ノズル 250 °C 前後、ベッド 70 °C）とファンは、フィラメントのプリセットのままで構いません。
 
 ### プリセットから変えるところ
@@ -71,6 +71,7 @@ Bambu Lab A1・Bambu Studio での設定です。ほかのプリンターでも�
 ### 状態ランプのレンズ（透明の PETG）
 FDM では、ガラスのように向こうが見える透明にはなりません。それでも、**中にすき間を作らない**ことと、**ゆっくり熱めに刷る**ことで、LED の光がよく通るレンズになります。
 
+- **材料**は Bambu Lab の PETG Translucent（色は Clear）を使います（購入先：Bambu Lab 公式ストア）。
 - **黒とは別のプレートで刷ります。** AMS lite で黒から透明に切り替えると、少し残った黒が混ざってグレーになります。
 - `3mf/status_lens_plate_A1.3mf` を開くと、8個が 15 mm おきに並びます。1個だけだと層が小さすぎて、丸い頭が溶けて崩れます。
 - フィラメントのプリセットは **Bambu PETG Translucent**（他社品なら Generic PETG）を選びます。刷る前に、65 °C で 6〜8 時間乾燥させます（湿気を吸うと白っぽくなるため）。

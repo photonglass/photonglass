@@ -28,7 +28,7 @@ cheero Canvas 3200mAh IoT機器対応【USB-C Ver.】 (CHE-061-BK-IOT2; "IoT機�
 | Wire, red (AWG24, 1.04 mm outer diameter) | 0.2sq (7/0.18) AWG24-R | Akizuki Denshi 111090 | Length of the cable |
 | Wire, black (as above) | 0.2sq (7/0.18) AWG24-BK | Akizuki Denshi 111091 | Length of the cable |
 | XH housing, 2-pin | JST XHP-2 | Akizuki Denshi 112255 | 1 |
-| **XH contacts (crimp terminals)** | **JST SXH-001T-P0.6** | **Akizuki Denshi 112265** | 2 |
+| **XH contacts (crimp terminals)** | **JST SXH-001T-P0.6** | **Akizuki Denshi 112264** (pack of 10) | 2 |
 | Heat-shrink tubing (1.5–2 mm inner diameter) | | | About 2 cm |
 | Heat-shrink tubing (about 2.5 mm inner diameter, to bundle the red and black wires) | | | About 3 cm |
 | Screw | WILCO (ウィルコ) FXB-1430EB (M1.4×3.0 low-head B-tite, black) | WILCO | 1 |

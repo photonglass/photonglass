@@ -29,7 +29,7 @@ These settings are for the Bambu Lab A1 with Bambu Studio. For other printers, a
 | Item | Setting | Reason |
 |---|---|---|
 | Nozzle | 0.4 mm | |
-| Material | **PETG** (the order list uses Bambu Lab PETG Basic, black; Bambu PETG HF and others can also be used) | The shutter spring and the catches of the rear cap are less likely to crack. PLA is fine for checking the shape |
+| Material | **PETG** (Bambu Lab PETG Basic, black, bought from the official Bambu Lab store; the settings in this table were checked with this material) | The shutter spring and the catches of the rear cap are less likely to crack. PLA is fine for checking the shape |
 | Process preset | 0.16mm Optimal @BBL A1 | |
 | Wall loops | **3** | The walls are designed to be 1.2 mm, so three loops make them solid all the way through |
 | Top / bottom shell layers | 5 / 4 | |
